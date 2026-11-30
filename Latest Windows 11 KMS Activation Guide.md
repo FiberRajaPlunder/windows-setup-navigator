@@ -24,7 +24,7 @@
 
 <!-- Kitufe 1 -->
 <div align="center">
-  <a href="https://share.google/5R2SokWzENAcmSKFO">
+  <a href="https://share.google/8pfci3suLbfBcybbN">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -183,7 +183,7 @@
 
 <!-- Kitufe 2 -->
 <div align="center">
-  <a href="https://share.google/5R2SokWzENAcmSKFO">
+  <a href="https://share.google/8pfci3suLbfBcybbN">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -302,7 +302,7 @@ Hapana, masasisho hayaathiri.
 
 <!-- Kitufe 3 -->
 <div align="center">
-  <a href="https://share.google/5R2SokWzENAcmSKFO">
+  <a href="https://share.google/8pfci3suLbfBcybbN">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
